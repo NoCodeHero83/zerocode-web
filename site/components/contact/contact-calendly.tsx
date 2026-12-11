@@ -23,9 +23,8 @@ export function ContactCalendly({ locale }: Props) {
   const isEs = locale === 'es'
 
   // Copia exacta del widget premium de /lets-talk (final-cta.tsx)
-  const url = isEs
-    ? 'https://calendly.com/andres-diaz-/llamada-de-diagnostico-zerocode?hide_event_type_details=1&hide_gdpr_banner=1&background_color=1a1a2e&text_color=ffffff&primary_color=7c3aed'
-    : 'https://calendly.com/andres-diaz-/discoverycall?hide_event_type_details=1&hide_gdpr_banner=1&background_color=1a1a2e&text_color=ffffff&primary_color=7c3aed'
+  const url =
+    'https://calendly.com/andres-diaz-/llamada-de-diagnostico-zerocode?hide_event_type_details=1&hide_gdpr_banner=1&background_color=1a1a2e&text_color=ffffff&primary_color=7c3aed'
 
   const copy = isEs
     ? {
